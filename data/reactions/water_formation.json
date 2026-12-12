@@ -1,0 +1,5 @@
+{
+  "name": "water_formation",
+  "balanced": "2 H2 + O2 -> 2 H2O",
+  "balanced_by": "chemistry_studio.science.reactions.balance"
+}

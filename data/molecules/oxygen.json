@@ -1,0 +1,36 @@
+{
+  "name": "oxygen",
+  "formula": "O2",
+  "geometry_kind": "measured",
+  "source": "NIST CCCBDB experimental gas-phase geometry (verify at cccbdb.nist.gov)",
+  "units": {
+    "length": "angstrom"
+  },
+  "charge": 0,
+  "formal_charges": {},
+  "atoms": [
+    {
+      "symbol": "O",
+      "position": [
+        -0.604,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "O",
+      "position": [
+        0.604,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "bonds": [
+    {
+      "a": 0,
+      "b": 1,
+      "order": 2
+    }
+  ]
+}

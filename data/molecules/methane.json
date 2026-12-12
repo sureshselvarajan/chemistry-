@@ -1,0 +1,75 @@
+{
+  "name": "methane",
+  "formula": "CH4",
+  "geometry_kind": "measured",
+  "source": "NIST CCCBDB experimental gas-phase geometry (verify at cccbdb.nist.gov)",
+  "units": {
+    "length": "angstrom"
+  },
+  "charge": 0,
+  "formal_charges": {},
+  "atoms": [
+    {
+      "symbol": "C",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "H",
+      "position": [
+        0.6275797426091233,
+        0.6275797426091233,
+        0.6275797426091233
+      ]
+    },
+    {
+      "symbol": "H",
+      "position": [
+        0.6275797426091233,
+        -0.6275797426091233,
+        -0.6275797426091233
+      ]
+    },
+    {
+      "symbol": "H",
+      "position": [
+        -0.6275797426091233,
+        0.6275797426091233,
+        -0.6275797426091233
+      ]
+    },
+    {
+      "symbol": "H",
+      "position": [
+        -0.6275797426091233,
+        -0.6275797426091233,
+        0.6275797426091233
+      ]
+    }
+  ],
+  "bonds": [
+    {
+      "a": 0,
+      "b": 1,
+      "order": 1
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "order": 1
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "order": 1
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "order": 1
+    }
+  ]
+}

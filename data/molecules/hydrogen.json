@@ -1,0 +1,36 @@
+{
+  "name": "hydrogen",
+  "formula": "H2",
+  "geometry_kind": "measured",
+  "source": "NIST CCCBDB experimental gas-phase geometry (verify at cccbdb.nist.gov)",
+  "units": {
+    "length": "angstrom"
+  },
+  "charge": 0,
+  "formal_charges": {},
+  "atoms": [
+    {
+      "symbol": "H",
+      "position": [
+        -0.3705,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "H",
+      "position": [
+        0.3705,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "bonds": [
+    {
+      "a": 0,
+      "b": 1,
+      "order": 1
+    }
+  ]
+}
